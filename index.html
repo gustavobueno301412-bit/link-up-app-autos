@@ -546,7 +546,7 @@
 
     async function compartilharLoja() {
         const urlLoja = window.location.href;
-        const textoApp = 'Olha que top esse app com os melhores profissionais de Cruzeiro! 🛠️🚀';
+        const textoApp = 'Olha que top esse app com os melhores preços de veículos de Cruzeiro e Região! 🛠️🚀';
         if (navigator.share) {
             try { await navigator.share({ title: 'Link-Up App', text: textoApp, url: urlLoja }); } catch (err) {}
         } else {
@@ -597,7 +597,7 @@
                   `🎨 *Cor:* ${document.getElementById('cor').value}\n` +
                   `💎 *Opcionais:* ${document.getElementById('funcao').value}\n` +
                   `💰 *VALOR:* R$ ${document.getElementById('valor').value}\n\n` +
-                  `*AGUARDANDO FOTOS E COMPROVANTE!*`;
+                  `*Dados enviados! Agora envie as FOTOS do carro aqui no WhatsApp!*`;
                  
         const meuZap = "5512992448264";
         window.open(`https://wa.me/${meuZap}?text=${encodeURIComponent(msg)}`);
