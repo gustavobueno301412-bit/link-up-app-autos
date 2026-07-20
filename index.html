@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Link Up App Autos</title>
+    <title>🏍️ Link Up App Veículos 🚘</title>
     <style>
        
         /* Estilo do Novo Modal do Banner */
@@ -218,7 +218,7 @@
 <body>
 
 <header id="topo">
-    <div class="titulo-app">🏍️ Link Up App Autos 🚘</div>
+    <div class="titulo-app">🏍️ Link Up App Veículos 🚘</div>
     <div class="subtítulo-container">
        <div class="subtítulo-rotativo">Vendas de Veículos Cruzeiro e Região 🏍️🚘</div>
        <div class="subtítulo-rotativo">Bueno Software 👨🏻</div>
@@ -300,7 +300,10 @@
        
         <input type="text" id="valor" placeholder="💰 Valor de Venda (R$)" class="input-linkup">
 
-        <label style="font-size: 13px; margin-bottom: 10px; display: block;"><input type="checkbox" id="aceitoTermos"> Eu aceito os termos</label>
+        <label style="font-size: 13px; margin-bottom: 5px; display: block;">
+            <input type="checkbox" id="aceitoTermos"> Eu aceito os
+            <a href="javascript:void(0)" onclick="alert('TERMOS DE USO: Ao anunciar, você concorda que o Link Up é um facilitador de contatos e não assume responsabilidade por transações, garantias ou estados dos veículos anunciados. Mantenha seus dados sempre atualizados.')" style="color: #ff8c00;">Termos de Uso</a>
+        </label>
        
         <button onclick="irParaEtapa(3)" style="width: 100%; background: #ff8c00; color: white; border: none; padding: 15px; border-radius: 10px; font-weight: bold; cursor: pointer;">VER PLANOS ➡️</button>
     </div>
@@ -343,7 +346,7 @@
 
     const segmentosLojas = [
         { nome: "Lojas Link App: A maior loja de afiliados do Brasil", emoji: "🛒", link: "" },
-        { nome: "Artigos de Recém Nascido 0 a 1", emoji: "👶", link: "https://gustavobueno301412-bit.github.io/loja-link-app-baby/index.html" },
+        { nome: "Vitrine com os melhores Autônomos de Cruzeiro", emoji: "🛠️", link: "https://gustavobueno301412-bit.github.io/loja-link-app-baby/index.html" },
         { nome: "Artigos Pet em Geral", emoji: "🐾", link: "" },
         { nome: "Artigos Esportivos", emoji: "⚽", link: "" },
         { nome: "Artigos de Informática", emoji: "💻", link: "" },
@@ -390,7 +393,7 @@
 
     function voltarAoTopo() { window.scrollTo({top: 0, behavior: 'smooth'}); }
 
-  async function carregarDados() {
+async function carregarDados() {
         try {
             const response = await fetch(url);
             const text = await response.text();
@@ -464,7 +467,6 @@
             for (let i = 11; i <= 20; i++) { if (row.c[i] && row.c[i].v) fotosExtras.push(row.c[i].v); }
             const fotosJson = JSON.stringify(fotosExtras).replace(/"/g, '&quot;');
 
-            // MUDANÇA AQUI: Regra para ocultar Serviços de "Todos"
             const catLimpa = categoria.toLowerCase().trim();
             let podeMostrar = false;
             if (categoriaAtual === 'todos' && catLimpa !== 'serviços') {
